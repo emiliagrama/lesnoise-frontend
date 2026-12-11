@@ -105,7 +105,11 @@ API and WebSocket endpoints are configured through environment variables.
 
 ## Project Preview
 
+### Dashboard
+
 <img width="1460" height="671" alt="Capture d&#39;écran 2026-12-12 002251" src="https://github.com/user-attachments/assets/f71c97a2-14e0-4b36-8085-00fbab894d44" />
+
+### Interactive Review Session
 
 <img width="1771" height="910" alt="image" src="https://github.com/user-attachments/assets/ec18ae45-262f-45bf-bd7c-3464c55d4f02" />
 
